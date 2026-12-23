@@ -1,0 +1,30 @@
+## Interface: 16001
+## Title: Xal's Gear Up
+## Notes: A zone alert button with an Equip pill that shows while Forever Gear or Pawn sees an upgrade in your bags. One click wears it. /gearup for options.
+## Author: XalaMental
+## X-License: All Rights Reserved
+## X-Curse-Project-ID: 1897411
+## Version: @project-version@
+## OptionalDeps: ForeverGear, Pawn, Pawn_Forever
+## SavedVariables: XalsGearUpDB
+## SavedVariablesPerCharacter: XalsGearUpCharDB
+## IconTexture: Interface\AddOns\XalsGearUp\Icon.png
+
+libs\LibStub\LibStub.lua
+libs\CallbackHandler\CallbackHandler-1.0.lua
+libs\LibDataBroker\LibDataBroker-1.1.lua
+libs\LibDBIcon\LibDBIcon-1.0.lua
+
+Bootstrap.lua
+BrandStyle.lua
+XalsSkins.lua
+Xals3D.lua
+XalsStyles.lua
+WhatsNew.lua
+Looks.lua
+Button.lua
+Alert.lua
+Sources.lua
+Core.lua
+SettingsPanel.lua
+MinimapButton.lua
